@@ -1,4 +1,4 @@
-site_name: Basic MkDocs Example Project
+site_name: Documentació Docència
 theme:
   name: readthedocs
   highlightjs: true
@@ -14,3 +14,12 @@ markdown_extensions:
   - markdown_include.include:
       base_path: .
   - admonition
+nav:
+  - Inici: index.md
+  - Ús: usage.md
+  - API: api.md
+  - Mòduls:
+    - DWES:
+      - Exercicis i Solucions:
+        - Exercicis: Moduls/DWES/exercicisisolucions/Exercicis.md
+        - Solucions: Moduls/DWES/exercicisisolucions/Solucions.md
